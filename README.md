@@ -1,6 +1,6 @@
 # ASTechno website
 
-The website for **astechno.dev**: a launch page for Decisphere with email pre-registration, in English, Dutch, Arabic and German. Static pages plus one Cloudflare Pages Function. No runtime dependencies, third-party requests or analytics.
+The website for **astechno.dev**: a launch page for Decisphere with email pre-registration, in English, Dutch, Arabic, German and Norwegian. Static pages plus one Cloudflare Pages Function. No runtime dependencies, third-party requests or analytics.
 
 ## Local development
 
@@ -19,9 +19,10 @@ npx wrangler pages dev dist --d1 DB
 
 ## Editing and building
 
-- Edit `src/page.html` for structure and `src/translations.mjs` for all copy in the four languages.
+- Edit `src/page.html` for structure and `src/translations.mjs` for all copy in all languages.
 - Edit `styles.css` for presentation and `script.js` for the interactive symbol and the form.
-- Run `node tools/build.mjs` after edits. It regenerates the four pages, `robots.txt` and `sitemap.xml`, and packages the public files into ignored `dist/`. A new public file must be added to the list in `tools/build.mjs` and `tools/preview.mjs`.
+- Run `node tools/build.mjs` after edits. It regenerates the localized pages, `robots.txt` and `sitemap.xml`, and packages the public files into ignored `dist/`. A new public file must be added to the list in `tools/build.mjs` and `tools/preview.mjs`.
+- To add a language, add its copy, locale code and name to `src/translations.mjs`, its code to `functions/api/register.js`, and its page to `tools/preview.mjs`.
 - Do not edit generated pages directly. `node tools/build.mjs --check` detects stale output.
 
 ## Pre-registration
@@ -71,7 +72,7 @@ node --test tests/*.test.mjs
 node tools/build.mjs --check
 npx prettier@3.9.10 --check styles.css script.js src functions tests tools/*.mjs eslint.config.mjs package.json README.md
 npx eslint@10.13.0 .
-npx html-validate@11.17.0 index.html nl/index.html ar/index.html de/index.html
+npx html-validate@11.17.0 index.html nl/index.html ar/index.html de/index.html no/index.html
 ```
 
 ## Company disclosures — owner decision still outstanding

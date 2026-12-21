@@ -19,6 +19,16 @@ document.querySelectorAll("[data-lang]").forEach((link) => {
   });
 });
 
+const languageMenu = document.getElementById("languages");
+document.addEventListener("click", (event) => {
+  if (!languageMenu.contains(event.target)) languageMenu.open = false;
+});
+languageMenu.addEventListener("keydown", (event) => {
+  if (event.key !== "Escape" || !languageMenu.open) return;
+  languageMenu.open = false;
+  languageMenu.querySelector("summary").focus();
+});
+
 // The Decisphere symbol: drag its bar from "wondering" to "cooking".
 const play = document.getElementById("play");
 const playInput = document.getElementById("play-input");

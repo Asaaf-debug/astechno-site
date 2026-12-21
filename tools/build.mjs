@@ -1,7 +1,11 @@
 import { mkdir, readFile, writeFile, copyFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { translations, localeCodes } from "../src/translations.mjs";
+import {
+  translations,
+  localeCodes,
+  languageNames,
+} from "../src/translations.mjs";
 import { EMAIL_PATTERN } from "../functions/api/register.js";
 
 export const projectRoot = fileURLToPath(new URL("../", import.meta.url));
@@ -33,6 +37,7 @@ export async function renderPage(lang) {
     root: lang === "en" ? "./" : "../",
     home: "./",
     emailPattern: EMAIL_PATTERN.source,
+    languageName: languageNames[lang],
     fontSubset: lang === "ar" ? "arabic" : "latin",
     canonical: pageUrl(lang),
     locale: localeCodes[lang],
@@ -42,12 +47,18 @@ export async function renderPage(lang) {
     }).format(new Date()),
   };
   const raw = {
-    ...Object.fromEntries(
-      languages.map((key) => [
-        `current.${key}`,
-        lang === key ? 'aria-current="page"' : "",
-      ]),
-    ),
+    alternateLinks: languages
+      .map(
+        (key) =>
+          `<link rel="alternate" hreflang="${key}" href="${pageUrl(key)}" />`,
+      )
+      .join("\n    "),
+    languageLinks: Object.entries(languageNames)
+      .map(
+        ([key, name]) =>
+          `<li><a href="${values.root}${key === "en" ? "" : `${key}/`}" lang="${key}" hreflang="${key}" data-lang="${key}"${key === lang ? ' aria-current="page"' : ""}>${name}</a></li>`,
+      )
+      .join("\n              "),
     alternateLocales: languages
       .filter((key) => key !== lang)
       .map(
@@ -150,7 +161,7 @@ async function build() {
   console.log(
     check
       ? "Generated pages and metadata are current."
-      : "Built four localized pages and the static dist/ package.",
+      : `Built ${languages.length} localized pages and the static dist/ package.`,
   );
 }
 

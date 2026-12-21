@@ -9,6 +9,7 @@ const files = new Set([
   "nl/index.html",
   "ar/index.html",
   "de/index.html",
+  "no/index.html",
   "styles.css",
   "script.js",
   "logo-nav.png",
@@ -38,7 +39,7 @@ export function createPreviewServer() {
       return;
     }
     const url = new URL(request.url, "http://localhost");
-    if (/^\/(nl|ar|de)$/.test(url.pathname)) {
+    if (/^\/(nl|ar|de|no)$/.test(url.pathname)) {
       response.writeHead(301, { Location: `${url.pathname}/${url.search}` });
       response.end();
       return;

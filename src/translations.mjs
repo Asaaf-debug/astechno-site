@@ -259,6 +259,71 @@ export const translations = {
     "legal.kvk": "Handelsregisternummer (KvK)",
     "legal.vat": "Umsatzsteuer-Identifikationsnummer",
   },
+  no: {
+    "meta.title": "Decisphere kommer snart | ASTechno",
+    "meta.description":
+      "ASTechno, uavhengig programvare fra Nederland. Decisphere kommer snart. En ny måte å bestemme hva du skal lage til middag på.",
+    "brand.alt": "ASTechno-logo",
+    "nav.skip": "Gå til innholdet",
+    "nav.home": "ASTechno-forsiden",
+    "nav.main": "Hovednavigasjon",
+    "nav.about": "Om oss",
+    "nav.language": "Velg språk",
+    "hero.line1": "Mindre grubling.",
+    "hero.line2": "Mer matlaging.",
+    "hero.description": "En ny måte å bestemme hva du skal lage til middag på.",
+    "teaser.soon": "Kommer snart",
+    "nav.register": "Meld deg på",
+    "play.label": "Flytt streken fra grubling til matlaging",
+    "play.hint": "Dra i streken",
+    "play.start": "Grubler fortsatt",
+    "play.end": "Klar til å lage mat",
+    "play.gift1": "Det venter en",
+    "play.gift2": "gave på deg.",
+    "register.title": "Bli med fra første dag.",
+    "register.body":
+      "Decisphere er vår første app. Meld deg på nå, så sender vi deg nedlastingslenken på lanseringsdagen, sammen med en gave du kan hente. Hva det er, forblir en overraskelse inntil videre.",
+    "register.label": "E-postadresse",
+    "register.button": "Meld deg på",
+    "register.sending": "Melder deg på…",
+    "register.consent":
+      "Når du melder deg på, samtykker du til at vi sender deg e-post om lanseringen av Decisphere og gaven din. Du kan ombestemme deg når som helst.",
+    "register.trap": "La dette feltet stå tomt",
+    "register.invalid":
+      "Sjekk e-postadressen. Den skal se ut som navn@eksempel.no.",
+    "register.unavailable":
+      "E-postadressen din ble ikke lagret. Prøv igjen om noen minutter.",
+    "register.done.title": "Du er påmeldt!",
+    "register.done.body":
+      "Vi sender deg en e-post når Decisphere lanseres, med nedlastingslenken og hvordan du henter gaven din.",
+    "register.done.again": "Meld på en annen e-postadresse",
+    "privacy.title": "Slik bruker vi e-postadressen din",
+    "privacy.what":
+      "AS Technology V.O.F. lagrer e-postadressen din, språket ditt og tidspunktet du meldte deg på. Vi bruker opplysningene bare til å sende deg e-post om lanseringen av Decisphere og gaven din, basert på samtykket ditt.",
+    "privacy.where":
+      "Listen lagres hos Cloudflare, som drifter dette nettstedet. Vi selger den ikke og bruker den ikke til noe annet, og vi sletter den når e-postene om lanseringen er sendt og gavene er hentet.",
+    "privacy.rights":
+      "Vil du se, rette eller slette opplysningene dine, eller trekke tilbake samtykket? Send en e-post til contact@astechno.dev. Du kan også klage til datatilsynsmyndigheten der du bor. I Norge er det Datatilsynet, og i Nederland er det Autoriteit Persoonsgegevens.",
+    "play.word1": "Pasta?",
+    "play.word2": "Suppe?",
+    "play.word3": "Lapskaus?",
+    "play.word4": "Fårikål?",
+    "play.word5": "Ris?",
+    "play.word6": "Salat?",
+    "play.word7": "Pizza?",
+    "play.word8": "Taco?",
+    "about.title1": "Uavhengig programvare.",
+    "about.title2": "Laget med mening.",
+    "about.body":
+      "ASTechno er et uavhengig programvareselskap i Nederland. Vi utvikler gjennomtenkte produkter for hverdagen.",
+    "footer.contact": "Si hei",
+    "footer.top": "Til toppen",
+    "legal.title": "Selskapsopplysninger",
+    "legal.name": "Registrert navn",
+    "legal.trade": "Handelsnavn",
+    "legal.kvk": "Nederlandsk foretaksregister (KvK)",
+    "legal.vat": "MVA-nummer",
+  },
 };
 
 export const localeCodes = {
@@ -266,4 +331,14 @@ export const localeCodes = {
   nl: "nl_NL",
   ar: "ar_AR",
   de: "de_DE",
+  no: "nb_NO",
+};
+
+// Each language's own name, in the order of the language menu.
+export const languageNames = {
+  en: "English",
+  nl: "Nederlands",
+  de: "Deutsch",
+  no: "Norsk",
+  ar: "العربية",
 };

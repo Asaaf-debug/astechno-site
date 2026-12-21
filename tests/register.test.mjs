@@ -1,6 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
+import { translations } from "../src/translations.mjs";
 import {
   CONSENT_VERSION,
   normalizeEmail,
@@ -46,6 +47,14 @@ test("saves the address, language and consent version", async () => {
   assert.equal(row.lang, "nl");
   assert.equal(row.consent_version, CONSENT_VERSION);
   assert.ok(Date.parse(row.created_at));
+});
+
+test("accepts every language the site is published in", async () => {
+  for (const lang of Object.keys(translations)) {
+    const DB = createDatabase();
+    await post({ email: "a@example.com", lang }, { env: { DB } });
+    assert.equal(DB.rows()[0].lang, lang);
+  }
 });
 
 test("a repeated address is stored once and gets the same answer", async () => {
