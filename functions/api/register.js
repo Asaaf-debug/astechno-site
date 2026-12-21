@@ -1,7 +1,7 @@
 // Cloudflare Pages Function: POST /api/register
 // Stores a pre-registration in the D1 database bound to this project as `DB`.
 
-const LANGUAGES = ["en", "nl", "ar", "de"];
+const LANGUAGES = ["en", "nl", "ar", "de", "no"];
 const MAX_BODY_BYTES = 4096;
 const MAX_EMAIL_LENGTH = 254;
 // tools/build.mjs also puts this in the form's `pattern` attribute, where

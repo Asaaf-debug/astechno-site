@@ -7,10 +7,7 @@
     <title>{{meta.title}}</title>
     <meta name="description" content="{{meta.description}}" />
     <link rel="canonical" href="{{canonical}}" />
-    <link rel="alternate" hreflang="en" href="https://www.astechno.dev/" />
-    <link rel="alternate" hreflang="nl" href="https://www.astechno.dev/nl/" />
-    <link rel="alternate" hreflang="ar" href="https://www.astechno.dev/ar/" />
-    <link rel="alternate" hreflang="de" href="https://www.astechno.dev/de/" />
+    {{alternateLinks}}
     <link
       rel="alternate"
       hreflang="x-default"
@@ -65,43 +62,20 @@
           <a href="#about">{{nav.about}}</a>
           <a href="#register">{{nav.register}}</a>
         </nav>
-        <nav class="languages" aria-label="{{nav.language}}">
-          <a
-            href="{{root}}"
-            lang="en"
-            hreflang="en"
-            data-lang="en"
-            aria-label="English"
-            {{current.en}}
-            >EN</a
-          >
-          <a
-            href="{{root}}nl/"
-            lang="nl"
-            hreflang="nl"
-            data-lang="nl"
-            aria-label="Nederlands"
-            {{current.nl}}
-            >NL</a
-          >
-          <a
-            href="{{root}}ar/"
-            lang="ar"
-            hreflang="ar"
-            data-lang="ar"
-            aria-label="العربية"
-            {{current.ar}}
-            >عربي</a
-          >
-          <a
-            href="{{root}}de/"
-            lang="de"
-            hreflang="de"
-            data-lang="de"
-            aria-label="Deutsch"
-            {{current.de}}
-            >DE</a
-          >
+        <nav aria-label="{{nav.language}}">
+          <details class="languages" id="languages">
+            <summary>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+                <circle cx="12" cy="12" r="10" />
+                <ellipse cx="12" cy="12" rx="4.5" ry="10" />
+                <path d="M2 12h20" />
+              </svg>
+              {{languageName}}
+            </summary>
+            <ul>
+              {{languageLinks}}
+            </ul>
+          </details>
         </nav>
       </div>
     </header>
