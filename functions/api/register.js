@@ -4,8 +4,10 @@
 const LANGUAGES = ["en", "nl", "ar", "de"];
 const MAX_BODY_BYTES = 4096;
 const MAX_EMAIL_LENGTH = 254;
-const EMAIL_PATTERN =
-  /^[^\s@<>"(),:;\\[\]]+@[^\s@.<>"(),:;\\[\]]+(\.[^\s@.<>"(),:;\\[\]]+)+$/;
+// tools/build.mjs also puts this in the form's `pattern` attribute, where
+// browsers use the stricter `v` flag, so punctuation in the class is escaped.
+export const EMAIL_PATTERN =
+  /^[A-Za-z0-9!#$%&'*+\/=?^_`\{\|\}~\-]+(?:\.[A-Za-z0-9!#$%&'*+\/=?^_`\{\|\}~\-]+)*@(?:[A-Za-z0-9](?:[A-Za-z0-9\-]{0,61}[A-Za-z0-9])?\.)+(?:[A-Za-z]{2,63}|[Xx][Nn]--[A-Za-z0-9\-]{2,59})$/;
 
 // Change this whenever the consent wording or privacy notice changes, so each
 // stored address can be matched to the text its owner agreed to.

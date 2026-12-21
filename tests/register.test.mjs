@@ -61,13 +61,33 @@ test("a repeated address is stored once and gets the same answer", async () => {
 });
 
 test("rejects addresses that cannot be emailed", async () => {
-  for (const email of ["", "plain", "a@b", "a b@example.com", "a@@b.com"])
+  for (const email of [
+    "",
+    "plain",
+    "a@b",
+    "a b@example.com",
+    "a@@b.com",
+    "asdf@asdf",
+    "@example.com",
+    "a@example.c",
+    "a@example.123",
+    "a@.com",
+    "a@example..com",
+    "a@-example.com",
+    ".a@example.com",
+    "a.@example.com",
+    "a..b@example.com",
+    "a@example.com,b@example.com",
+  ])
     assert.equal(normalizeEmail(email), null, email);
   assert.equal(normalizeEmail(`${"a".repeat(250)}@example.com`), null);
-  assert.equal(
-    normalizeEmail("a.b+tag@mail.example.nl"),
+  for (const email of [
     "a.b+tag@mail.example.nl",
-  );
+    "o'brien@example.co.uk",
+    "user_1@my-shop.online",
+    "x@xn--mnchen-3ya.de",
+  ])
+    assert.equal(normalizeEmail(email), email);
   const response = await post({ email: "plain" }, { env: {} });
   assert.equal(response.status, 400);
 });

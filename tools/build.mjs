@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile, copyFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { translations, localeCodes } from "../src/translations.mjs";
+import { EMAIL_PATTERN } from "../functions/api/register.js";
 
 export const projectRoot = fileURLToPath(new URL("../", import.meta.url));
 export const languages = Object.keys(translations);
@@ -31,6 +32,7 @@ export async function renderPage(lang) {
     dir: lang === "ar" ? "rtl" : "ltr",
     root: lang === "en" ? "./" : "../",
     home: "./",
+    emailPattern: EMAIL_PATTERN.source,
     fontSubset: lang === "ar" ? "arabic" : "latin",
     canonical: pageUrl(lang),
     locale: localeCodes[lang],
