@@ -33,9 +33,10 @@ export const translations = {
       "Check the email address. It should look like name@example.com.",
     "register.unavailable":
       "Your email wasn’t saved. Try again in a few minutes.",
-    "register.done.title": "You’re on the list.",
+    "register.done.title": "You’re pre-registered!",
     "register.done.body":
       "We’ll email you when Decisphere launches, with your download link and how to claim your gift.",
+    "register.done.again": "Register another email address",
     "privacy.title": "How we use your email",
     "privacy.what":
       "AS Technology V.O.F. stores your email address, your language and the time you signed up. We use them only to email you about the Decisphere launch and your gift, based on your consent.",
@@ -97,9 +98,10 @@ export const translations = {
       "Controleer het e-mailadres. Het moet lijken op naam@voorbeeld.nl.",
     "register.unavailable":
       "Je e-mailadres is niet opgeslagen. Probeer het over een paar minuten opnieuw.",
-    "register.done.title": "Je staat op de lijst.",
+    "register.done.title": "Je bent aangemeld!",
     "register.done.body":
       "We mailen je zodra Decisphere er is, met je downloadlink en uitleg over hoe je je cadeau claimt.",
+    "register.done.again": "Nog een e-mailadres aanmelden",
     "privacy.title": "Zo gebruiken we je e-mailadres",
     "privacy.what":
       "AS Technology V.O.F. bewaart je e-mailadres, je taal en het moment waarop je je aanmeldde. We gebruiken die gegevens alleen om je te mailen over de lancering van Decisphere en je cadeau, op basis van je toestemming.",
@@ -161,9 +163,10 @@ export const translations = {
       "تحقّق من البريد الإلكتروني. يجب أن يكون بهذا الشكل: name@example.com.",
     "register.unavailable":
       "لم يُحفظ بريدك الإلكتروني. حاول مجددًا بعد بضع دقائق.",
-    "register.done.title": "أنت الآن على القائمة.",
+    "register.done.title": "تم تسجيلك بنجاح!",
     "register.done.body":
       "سنراسلك عند إطلاق Decisphere، ومع الرسالة رابط التنزيل وطريقة استلام هديتك.",
+    "register.done.again": "سجّل بريدًا إلكترونيًا آخر",
     "privacy.title": "كيف نستخدم بريدك الإلكتروني",
     "privacy.what":
       "تحتفظ AS Technology V.O.F. ببريدك الإلكتروني ولغتك ووقت تسجيلك. نستخدم هذه البيانات فقط لمراسلتك بشأن إطلاق Decisphere وهديتك، بناءً على موافقتك.",
@@ -225,9 +228,10 @@ export const translations = {
       "Prüfe die E-Mail-Adresse. Sie sollte so aussehen: name@beispiel.de.",
     "register.unavailable":
       "Deine E-Mail-Adresse wurde nicht gespeichert. Versuche es in ein paar Minuten noch einmal.",
-    "register.done.title": "Du stehst auf der Liste.",
+    "register.done.title": "Du bist angemeldet!",
     "register.done.body":
       "Wir schreiben dir, sobald Decisphere startet, mit deinem Downloadlink und wie du dein Geschenk einlöst.",
+    "register.done.again": "Weitere E-Mail-Adresse anmelden",
     "privacy.title": "So verwenden wir deine E-Mail-Adresse",
     "privacy.what":
       "AS Technology V.O.F. speichert deine E-Mail-Adresse, deine Sprache und den Zeitpunkt deiner Anmeldung. Wir verwenden diese Daten nur, um dir zum Start von Decisphere und zu deinem Geschenk zu schreiben. Grundlage ist deine Einwilligung.",

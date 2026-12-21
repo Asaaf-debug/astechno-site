@@ -98,7 +98,6 @@ function moveTo(target, duration = 350) {
 }
 
 function setUpPlay() {
-  let touched = false;
   let dragging = false;
   let grabOffset = 0;
   const pointerPosition = (event) => {
@@ -107,7 +106,6 @@ function setUpPlay() {
     return ((x - BAR_START) / (BAR_END - BAR_START)) * 100;
   };
   const markTouched = () => {
-    touched = true;
     window.cancelAnimationFrame(animation);
     playHint.classList.add("is-used");
   };
@@ -169,9 +167,10 @@ function setUpPlay() {
   // One small nudge shows that the bar moves.
   if (!reducedMotion.matches)
     window.setTimeout(async () => {
-      if (touched) return;
+      // Registering also moves the bar, so it counts as used from then on.
+      if (playHint.classList.contains("is-used")) return;
       await moveTo(66, 550);
-      if (!touched) moveTo(50, 700);
+      if (!playHint.classList.contains("is-used")) moveTo(50, 700);
     }, 900);
 }
 
@@ -182,7 +181,40 @@ const form = document.getElementById("register-form");
 const email = document.getElementById("email");
 const emailError = document.getElementById("email-error");
 const registered = document.getElementById("registered");
+const registeredEmail = document.getElementById("registered-email");
+const registerSection = document.getElementById("register");
+const registerAgain = document.getElementById("register-again");
 form.noValidate = true;
+registerAgain.hidden = false;
+
+// Remembers only that this tab registered, not the address, so the
+// confirmation survives a reload or a language switch.
+const REGISTERED_KEY = "registered";
+function rememberRegistered(value) {
+  try {
+    if (value) window.sessionStorage.setItem(REGISTERED_KEY, "yes");
+    else window.sessionStorage.removeItem(REGISTERED_KEY);
+  } catch {
+    // Storage can be blocked. The confirmation still shows this time.
+  }
+}
+function wasRegistered() {
+  try {
+    return window.sessionStorage.getItem(REGISTERED_KEY) === "yes";
+  } catch {
+    return false;
+  }
+}
+registerSection.classList.toggle("is-registered", wasRegistered());
+
+registerAgain.addEventListener("click", () => {
+  rememberRegistered(false);
+  registerSection.classList.remove("is-registered");
+  // Without JavaScript the confirmation is shown by the address's #registered.
+  if (window.location.hash === "#registered") window.location.hash = "register";
+  form.reset();
+  email.focus();
+});
 
 function clearError() {
   emailError.textContent = "";
@@ -227,9 +259,11 @@ form.addEventListener("submit", async (event) => {
   button.removeAttribute("aria-disabled");
   button.textContent = label;
   if (status === 200) {
-    form.hidden = true;
-    registered.classList.add("is-shown");
-    registered.focus();
+    registeredEmail.textContent = email.value;
+    rememberRegistered(true);
+    registerSection.classList.add("is-registered");
+    registered.focus({ preventScroll: true });
+    registered.scrollIntoView({ block: "center" });
     playHint.classList.add("is-used");
     moveTo(100, 600);
   } else if (status === 400) showError(form.dataset.invalid, true);
