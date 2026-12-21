@@ -50,7 +50,7 @@ export const translations = {
     "play.word5": "Rice?",
     "play.word6": "Salad?",
     "play.word7": "Pizza?",
-    "play.word8": "Again?",
+    "play.word8": "Tacos?",
     "about.title1": "Independent software.",
     "about.title2": "Built with purpose.",
     "about.body":
@@ -114,7 +114,7 @@ export const translations = {
     "play.word5": "Rijst?",
     "play.word6": "Salade?",
     "play.word7": "Pizza?",
-    "play.word8": "Alweer?",
+    "play.word8": "Tacos?",
     "about.title1": "Onafhankelijke software.",
     "about.title2": "Gebouwd met een doel.",
     "about.body":
@@ -178,7 +178,7 @@ export const translations = {
     "play.word5": "أرز؟",
     "play.word6": "سلطة؟",
     "play.word7": "بيتزا؟",
-    "play.word8": "مجددًا؟",
+    "play.word8": "تاكو؟",
     "about.title1": "برمجيات مستقلة.",
     "about.title2": "نطوّرها لهدف واضح.",
     "about.body":
@@ -242,7 +242,7 @@ export const translations = {
     "play.word5": "Reis?",
     "play.word6": "Salat?",
     "play.word7": "Pizza?",
-    "play.word8": "Nochmal?",
+    "play.word8": "Tacos?",
     "about.title1": "Unabhängige Software.",
     "about.title2": "Mit Sinn entwickelt.",
     "about.body":
