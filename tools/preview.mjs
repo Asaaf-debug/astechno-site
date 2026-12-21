@@ -12,7 +12,10 @@ const files = new Set([
   "styles.css",
   "script.js",
   "logo-nav.png",
+  "favicon.svg",
   "assets/decisphere-logo.png",
+  "assets/fonts/readex-pro-latin.woff2",
+  "assets/fonts/readex-pro-arabic.woff2",
   "robots.txt",
   "sitemap.xml",
 ]);
@@ -21,6 +24,8 @@ const mime = {
   ".css": "text/css; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
   ".png": "image/png",
+  ".svg": "image/svg+xml",
+  ".woff2": "font/woff2",
   ".txt": "text/plain; charset=utf-8",
   ".xml": "application/xml; charset=utf-8",
 };

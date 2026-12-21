@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#F6F2EB" />
+    <meta name="theme-color" content="#FFFFFF" />
     <title>Decisphere komt eraan | ASTechno</title>
     <meta name="description" content="ASTechno, onafhankelijke software uit Nederland. Decisphere komt eraan. Een andere manier om te kiezen wat je gaat koken." />
     <link rel="canonical" href="https://www.astechno.dev/nl/" />
@@ -37,6 +37,14 @@
       content="https://www.astechno.dev/logo-nav.png"
     />
     <meta name="twitter:image:alt" content="ASTechno-logo" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../assets/fonts/readex-pro-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../styles.css" />
     <script src="../script.js" defer></script>
     <script type="application/ld+json">
@@ -45,6 +53,7 @@
   </head>
   <body>
     <a class="skip-link" href="#main">Ga naar de inhoud</a>
+    <div class="flood" id="flood" aria-hidden="true"></div>
     <header class="site-header wrap" id="top" tabindex="-1">
       <a class="brand" href="./" aria-label="ASTechno startpagina">
         <span class="brand-mark" aria-hidden="true">
@@ -56,6 +65,7 @@
         <nav class="main-nav" aria-label="Hoofdnavigatie">
           <a href="#decisphere">Decisphere</a>
           <a href="#about">Over ons</a>
+          <a href="#register">Meld je aan</a>
         </nav>
         <nav class="languages" aria-label="Kies een taal">
           <a
@@ -100,8 +110,12 @@
     <main id="main" tabindex="-1">
       <section class="hero wrap" aria-labelledby="hero-title">
         <div class="hero-copy" id="building">
-          <h1 id="hero-title">Minder twijfelen.<br /><em>Meer koken.</em></h1>
+          <h1 id="hero-title">
+            <span class="line line-wondering">Minder twijfelen.</span>
+            <span class="line line-cooking">Meer koken.</span>
+          </h1>
           <p class="hero-description">Een andere manier om te kiezen wat je gaat koken.</p>
+          <a class="button" href="#register">Meld je aan</a>
         </div>
         <figure
           class="teaser"
@@ -109,21 +123,174 @@
           tabindex="-1"
           aria-labelledby="teaser-name teaser-status"
         >
-          <p class="teaser-status" id="teaser-status">Binnenkort</p>
-          <div class="product-symbol" aria-hidden="true">
-            <img
-              class="product-logo"
-              src="../assets/decisphere-logo.png"
-              width="513"
-              height="580"
-              alt=""
-              fetchpriority="high"
+          <div class="play" id="play" dir="ltr">
+            <svg
+              class="play-symbol"
+              viewBox="-6 6 547 447"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <defs>
+                <clipPath id="decided">
+                  <rect
+                    id="decided-area"
+                    x="-6"
+                    y="0"
+                    width="241"
+                    height="460"
+                  />
+                </clipPath>
+                <clipPath id="undecided">
+                  <rect
+                    id="undecided-area"
+                    x="297"
+                    y="0"
+                    width="600"
+                    height="460"
+                  />
+                </clipPath>
+              </defs>
+              <g clip-path="url(#undecided)">
+                <ellipse
+                  class="ring"
+                  cx="267.5"
+                  cy="229.5"
+                  rx="216.5"
+                  ry="207"
+                />
+                <g class="words" direction="ltr">
+                  <text x="372" y="112">Pasta?</text>
+                  <text x="392" y="190">Soep?</text>
+                  <text x="378" y="270">Curry?</text>
+                  <text x="362" y="350">Eieren?</text>
+                  <text x="172" y="104">Rijst?</text>
+                  <text x="138" y="184">Salade?</text>
+                  <text x="150" y="272">Pizza?</text>
+                  <text x="178" y="354">Tacos?</text>
+                </g>
+              </g>
+              <ellipse
+                class="disc"
+                cx="267.5"
+                cy="229.5"
+                rx="226.5"
+                ry="217"
+                clip-path="url(#decided)"
+              />
+              <g class="gift" direction="ltr">
+                <text x="267.5" y="222">Er ligt een</text>
+                <text x="267.5" y="272">cadeau klaar.</text>
+              </g>
+              <rect
+                class="bar"
+                id="bar"
+                x="252"
+                y="13"
+                width="28"
+                height="434"
+              />
+            </svg>
+            <input
+              class="play-input"
+              id="play-input"
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+              aria-label="Schuif de balk van twijfelen naar koken"
+              data-start="Nog aan het twijfelen"
+              data-end="Klaar om te koken"
+              hidden
             />
           </div>
-          <figcaption class="teaser-name" id="teaser-name">
-            <bdi>Decisphere</bdi>
+          <p class="play-hint" id="play-hint" aria-hidden="true" hidden>
+            Versleep de balk
+          </p>
+          <figcaption class="teaser-caption">
+            <span class="wordmark" id="teaser-name">
+              <img
+                src="../assets/decisphere-logo.png"
+                width="513"
+                height="580"
+                alt="Decisphere"
+              />
+            </span>
+            <span class="teaser-status" id="teaser-status"
+              >Binnenkort</span
+            >
           </figcaption>
         </figure>
+      </section>
+      <section
+        class="register-section"
+        id="register"
+        aria-labelledby="register-title"
+        tabindex="-1"
+      >
+        <div class="wrap register-grid">
+          <div class="register-copy">
+            <h2 id="register-title">Wees erbij vanaf dag één.</h2>
+            <p>Decisphere is onze eerste app. Meld je nu aan, dan mailen we je op de dag van de lancering de downloadlink en een cadeau om te claimen. Wat het is, blijft nog even een verrassing.</p>
+          </div>
+          <div class="register-action">
+            <div class="registered" id="registered" tabindex="-1">
+              <h3>Je staat op de lijst.</h3>
+              <p>We mailen je zodra Decisphere er is, met je downloadlink en uitleg over hoe je je cadeau claimt.</p>
+            </div>
+            <p class="form-error form-error-static" id="error-invalid">
+              Controleer het e-mailadres. Het moet lijken op naam@voorbeeld.nl.
+            </p>
+            <p class="form-error form-error-static" id="error-unavailable">
+              Je e-mailadres is niet opgeslagen. Probeer het over een paar minuten opnieuw.
+            </p>
+            <form
+              class="register-form"
+              id="register-form"
+              action="/api/register"
+              method="post"
+              data-invalid="Controleer het e-mailadres. Het moet lijken op naam@voorbeeld.nl."
+              data-unavailable="Je e-mailadres is niet opgeslagen. Probeer het over een paar minuten opnieuw."
+              data-sending="Bezig met aanmelden…"
+            >
+              <input type="hidden" name="lang" value="nl" />
+              <div class="trap" aria-hidden="true">
+                <label for="website">Laat dit veld leeg</label>
+                <input
+                  id="website"
+                  name="website"
+                  type="text"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+              <label for="email">E-mailadres</label>
+              <div class="field">
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  dir="ltr"
+                  autocomplete="email"
+                  maxlength="254"
+                  pattern="^[A-Za-z0-9!#$%&amp;&#39;*+\/=?^_`\{\|\}~\-]+(?:\.[A-Za-z0-9!#$%&amp;&#39;*+\/=?^_`\{\|\}~\-]+)*@(?:[A-Za-z0-9](?:[A-Za-z0-9\-]{0,61}[A-Za-z0-9])?\.)+(?:[A-Za-z]{2,63}|[Xx][Nn]--[A-Za-z0-9\-]{2,59})$"
+                  required
+                  aria-describedby="email-error consent"
+                />
+                <button class="button" type="submit">
+                  Meld je aan
+                </button>
+              </div>
+              <p class="form-error" id="email-error" role="alert"></p>
+              <p class="consent" id="consent">Door je aan te melden, ga je ermee akkoord dat we je mailen over de lancering van Decisphere en je cadeau. Je kunt je altijd bedenken.</p>
+            </form>
+            <details class="privacy">
+              <summary>Zo gebruiken we je e-mailadres</summary>
+              <p>AS Technology V.O.F. bewaart je e-mailadres, je taal en het moment waarop je je aanmeldde. We gebruiken die gegevens alleen om je te mailen over de lancering van Decisphere en je cadeau, op basis van je toestemming.</p>
+              <p>De lijst staat bij Cloudflare, dat deze website host. We verkopen de lijst niet, gebruiken hem nergens anders voor en verwijderen hem zodra de lanceringsmails zijn verstuurd en de cadeaus zijn geclaimd.</p>
+              <p>Wil je je gegevens inzien, aanpassen of laten verwijderen, of je toestemming intrekken? Mail dan naar contact@astechno.dev. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens.</p>
+            </details>
+          </div>
+        </div>
       </section>
       <section
         class="about-section"
@@ -132,15 +299,8 @@
         tabindex="-1"
       >
         <div class="wrap about-grid">
-          <div>
-            <p class="eyebrow">Over ASTechno</p>
-            <h2 id="about-title">
-              Onafhankelijke software.<br /><em>Gebouwd met een doel.</em>
-            </h2>
-          </div>
-          <div class="about-copy">
-            <p>ASTechno is een onafhankelijk softwarebedrijf uit Nederland. We ontwikkelen doordachte producten voor het dagelijks leven.</p>
-          </div>
+          <h2 id="about-title">Onafhankelijke software.<br />Gebouwd met een doel.</h2>
+          <p>ASTechno is een onafhankelijk softwarebedrijf uit Nederland. We ontwikkelen doordachte producten voor het dagelijks leven.</p>
         </div>
       </section>
     </main>
@@ -149,11 +309,11 @@
         <div class="footer-top">
           <div>
             <a class="footer-brand" href="./" aria-label="ASTechno startpagina"
-              >ASTechno<span class="brand-period">.</span></a
+              >ASTechno</a
             >
           </div>
           <div class="footer-contact">
-            <span class="eyebrow">Laat van je horen</span
+            <span>Laat van je horen</span
             ><a href="mailto:contact@astechno.dev" dir="ltr"
               >contact@astechno.dev</a
             >
@@ -187,7 +347,7 @@
               <time data-copyright-year datetime="2026">2026</time> AS
               Technology V.O.F.</bdi
             ></small
-          ><a href="#top">Terug naar boven<span aria-hidden="true"> ↑</span></a>
+          ><a href="#top">Terug naar boven</a>
         </div>
       </div>
     </footer>

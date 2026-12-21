@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#F6F2EB" />
+    <meta name="theme-color" content="#FFFFFF" />
     <title>Decisphere قريبًا | ASTechno</title>
     <meta name="description" content="ASTechno، شركة برمجيات مستقلة في هولندا. Decisphere قريبًا. طريقة مختلفة لاختيار ما ستطبخه." />
     <link rel="canonical" href="https://www.astechno.dev/ar/" />
@@ -37,6 +37,14 @@
       content="https://www.astechno.dev/logo-nav.png"
     />
     <meta name="twitter:image:alt" content="شعار ASTechno" />
+    <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="../assets/fonts/readex-pro-arabic.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="../styles.css" />
     <script src="../script.js" defer></script>
     <script type="application/ld+json">
@@ -45,6 +53,7 @@
   </head>
   <body>
     <a class="skip-link" href="#main">انتقل إلى المحتوى</a>
+    <div class="flood" id="flood" aria-hidden="true"></div>
     <header class="site-header wrap" id="top" tabindex="-1">
       <a class="brand" href="./" aria-label="صفحة ASTechno الرئيسية">
         <span class="brand-mark" aria-hidden="true">
@@ -56,6 +65,7 @@
         <nav class="main-nav" aria-label="التنقل الرئيسي">
           <a href="#decisphere">Decisphere</a>
           <a href="#about">عن الشركة</a>
+          <a href="#register">سجّل مسبقًا</a>
         </nav>
         <nav class="languages" aria-label="اختر اللغة">
           <a
@@ -100,8 +110,12 @@
     <main id="main" tabindex="-1">
       <section class="hero wrap" aria-labelledby="hero-title">
         <div class="hero-copy" id="building">
-          <h1 id="hero-title">حيرة أقل.<br /><em>متعة أكثر في الطبخ.</em></h1>
+          <h1 id="hero-title">
+            <span class="line line-wondering">حيرة أقل.</span>
+            <span class="line line-cooking">متعة أكثر في الطبخ.</span>
+          </h1>
           <p class="hero-description">طريقة مختلفة لاختيار ما ستطبخه.</p>
+          <a class="button" href="#register">سجّل مسبقًا</a>
         </div>
         <figure
           class="teaser"
@@ -109,21 +123,174 @@
           tabindex="-1"
           aria-labelledby="teaser-name teaser-status"
         >
-          <p class="teaser-status" id="teaser-status">قريبًا</p>
-          <div class="product-symbol" aria-hidden="true">
-            <img
-              class="product-logo"
-              src="../assets/decisphere-logo.png"
-              width="513"
-              height="580"
-              alt=""
-              fetchpriority="high"
+          <div class="play" id="play" dir="ltr">
+            <svg
+              class="play-symbol"
+              viewBox="-6 6 547 447"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <defs>
+                <clipPath id="decided">
+                  <rect
+                    id="decided-area"
+                    x="-6"
+                    y="0"
+                    width="241"
+                    height="460"
+                  />
+                </clipPath>
+                <clipPath id="undecided">
+                  <rect
+                    id="undecided-area"
+                    x="297"
+                    y="0"
+                    width="600"
+                    height="460"
+                  />
+                </clipPath>
+              </defs>
+              <g clip-path="url(#undecided)">
+                <ellipse
+                  class="ring"
+                  cx="267.5"
+                  cy="229.5"
+                  rx="216.5"
+                  ry="207"
+                />
+                <g class="words" direction="rtl">
+                  <text x="372" y="112">باستا؟</text>
+                  <text x="392" y="190">شوربة؟</text>
+                  <text x="378" y="270">كبسة؟</text>
+                  <text x="362" y="350">ملوخية؟</text>
+                  <text x="172" y="104">أرز؟</text>
+                  <text x="138" y="184">سلطة؟</text>
+                  <text x="150" y="272">بيتزا؟</text>
+                  <text x="178" y="354">مقلوبة؟</text>
+                </g>
+              </g>
+              <ellipse
+                class="disc"
+                cx="267.5"
+                cy="229.5"
+                rx="226.5"
+                ry="217"
+                clip-path="url(#decided)"
+              />
+              <g class="gift" direction="rtl">
+                <text x="267.5" y="222">هناك هدية</text>
+                <text x="267.5" y="272">في انتظارك.</text>
+              </g>
+              <rect
+                class="bar"
+                id="bar"
+                x="252"
+                y="13"
+                width="28"
+                height="434"
+              />
+            </svg>
+            <input
+              class="play-input"
+              id="play-input"
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+              aria-label="حرّك الشريط من الحيرة إلى الطبخ"
+              data-start="ما زلت محتارًا"
+              data-end="جاهز للطبخ"
+              hidden
             />
           </div>
-          <figcaption class="teaser-name" id="teaser-name">
-            <bdi>Decisphere</bdi>
+          <p class="play-hint" id="play-hint" aria-hidden="true" hidden>
+            اسحب الشريط
+          </p>
+          <figcaption class="teaser-caption">
+            <span class="wordmark" id="teaser-name">
+              <img
+                src="../assets/decisphere-logo.png"
+                width="513"
+                height="580"
+                alt="Decisphere"
+              />
+            </span>
+            <span class="teaser-status" id="teaser-status"
+              >قريبًا</span
+            >
           </figcaption>
         </figure>
+      </section>
+      <section
+        class="register-section"
+        id="register"
+        aria-labelledby="register-title"
+        tabindex="-1"
+      >
+        <div class="wrap register-grid">
+          <div class="register-copy">
+            <h2 id="register-title">كن معنا يوم الإطلاق.</h2>
+            <p>Decisphere هو تطبيقنا الأول. سجّل مسبقًا وسنرسل إليك يوم الإطلاق رابط التنزيل مع هدية يمكنك استلامها. أما ما هي الهدية، فستبقى مفاجأة الآن.</p>
+          </div>
+          <div class="register-action">
+            <div class="registered" id="registered" tabindex="-1">
+              <h3>أنت الآن على القائمة.</h3>
+              <p>سنراسلك عند إطلاق Decisphere، ومع الرسالة رابط التنزيل وطريقة استلام هديتك.</p>
+            </div>
+            <p class="form-error form-error-static" id="error-invalid">
+              تحقّق من البريد الإلكتروني. يجب أن يكون بهذا الشكل: name@example.com.
+            </p>
+            <p class="form-error form-error-static" id="error-unavailable">
+              لم يُحفظ بريدك الإلكتروني. حاول مجددًا بعد بضع دقائق.
+            </p>
+            <form
+              class="register-form"
+              id="register-form"
+              action="/api/register"
+              method="post"
+              data-invalid="تحقّق من البريد الإلكتروني. يجب أن يكون بهذا الشكل: name@example.com."
+              data-unavailable="لم يُحفظ بريدك الإلكتروني. حاول مجددًا بعد بضع دقائق."
+              data-sending="جارٍ التسجيل…"
+            >
+              <input type="hidden" name="lang" value="ar" />
+              <div class="trap" aria-hidden="true">
+                <label for="website">اترك هذا الحقل فارغًا</label>
+                <input
+                  id="website"
+                  name="website"
+                  type="text"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+              <label for="email">البريد الإلكتروني</label>
+              <div class="field">
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  dir="ltr"
+                  autocomplete="email"
+                  maxlength="254"
+                  pattern="^[A-Za-z0-9!#$%&amp;&#39;*+\/=?^_`\{\|\}~\-]+(?:\.[A-Za-z0-9!#$%&amp;&#39;*+\/=?^_`\{\|\}~\-]+)*@(?:[A-Za-z0-9](?:[A-Za-z0-9\-]{0,61}[A-Za-z0-9])?\.)+(?:[A-Za-z]{2,63}|[Xx][Nn]--[A-Za-z0-9\-]{2,59})$"
+                  required
+                  aria-describedby="email-error consent"
+                />
+                <button class="button" type="submit">
+                  سجّل مسبقًا
+                </button>
+              </div>
+              <p class="form-error" id="email-error" role="alert"></p>
+              <p class="consent" id="consent">بالتسجيل المسبق، توافق على أن نراسلك بشأن إطلاق Decisphere وهديتك. يمكنك تغيير رأيك في أي وقت.</p>
+            </form>
+            <details class="privacy">
+              <summary>كيف نستخدم بريدك الإلكتروني</summary>
+              <p>تحتفظ AS Technology V.O.F. ببريدك الإلكتروني ولغتك ووقت تسجيلك. نستخدم هذه البيانات فقط لمراسلتك بشأن إطلاق Decisphere وهديتك، بناءً على موافقتك.</p>
+              <p>تُحفظ القائمة لدى Cloudflare التي تستضيف هذا الموقع. لا نبيعها ولا نستخدمها لأي غرض آخر، ونحذفها بعد إرسال رسائل الإطلاق واستلام الهدايا.</p>
+              <p>للاطلاع على بياناتك أو تصحيحها أو حذفها أو لسحب موافقتك، راسلنا على contact@astechno.dev. ويمكنك أيضًا تقديم شكوى إلى هيئة حماية البيانات، وهي في هولندا Autoriteit Persoonsgegevens.</p>
+            </details>
+          </div>
+        </div>
       </section>
       <section
         class="about-section"
@@ -132,15 +299,8 @@
         tabindex="-1"
       >
         <div class="wrap about-grid">
-          <div>
-            <p class="eyebrow">عن ASTechno</p>
-            <h2 id="about-title">
-              برمجيات مستقلة.<br /><em>نطوّرها لهدف واضح.</em>
-            </h2>
-          </div>
-          <div class="about-copy">
-            <p>ASTechno شركة برمجيات مستقلة مقرها هولندا. نطوّر منتجات مدروسة للحياة اليومية.</p>
-          </div>
+          <h2 id="about-title">برمجيات مستقلة.<br />نطوّرها لهدف واضح.</h2>
+          <p>ASTechno شركة برمجيات مستقلة مقرها هولندا. نطوّر منتجات مدروسة للحياة اليومية.</p>
         </div>
       </section>
     </main>
@@ -149,11 +309,11 @@
         <div class="footer-top">
           <div>
             <a class="footer-brand" href="./" aria-label="صفحة ASTechno الرئيسية"
-              >ASTechno<span class="brand-period">.</span></a
+              >ASTechno</a
             >
           </div>
           <div class="footer-contact">
-            <span class="eyebrow">يسعدنا تواصلك</span
+            <span>يسعدنا تواصلك</span
             ><a href="mailto:contact@astechno.dev" dir="ltr"
               >contact@astechno.dev</a
             >
@@ -187,7 +347,7 @@
               <time data-copyright-year datetime="2026">2026</time> AS
               Technology V.O.F.</bdi
             ></small
-          ><a href="#top">العودة إلى الأعلى<span aria-hidden="true"> ↑</span></a>
+          ><a href="#top">العودة إلى الأعلى</a>
         </div>
       </div>
     </footer>

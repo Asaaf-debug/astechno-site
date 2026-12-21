@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile, copyFile } from "node:fs/promises";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { translations, localeCodes } from "../src/translations.mjs";
+import { EMAIL_PATTERN } from "../functions/api/register.js";
 
 export const projectRoot = fileURLToPath(new URL("../", import.meta.url));
 export const languages = Object.keys(translations);
@@ -31,6 +32,8 @@ export async function renderPage(lang) {
     dir: lang === "ar" ? "rtl" : "ltr",
     root: lang === "en" ? "./" : "../",
     home: "./",
+    emailPattern: EMAIL_PATTERN.source,
+    fontSubset: lang === "ar" ? "arabic" : "latin",
     canonical: pageUrl(lang),
     locale: localeCodes[lang],
     year: new Intl.DateTimeFormat("en", {
@@ -133,7 +136,11 @@ async function build() {
       "styles.css",
       "script.js",
       "logo-nav.png",
+      "favicon.svg",
       "assets/decisphere-logo.png",
+      "assets/fonts/readex-pro-latin.woff2",
+      "assets/fonts/readex-pro-arabic.woff2",
+      "assets/fonts/OFL.txt",
     ]) {
       const target = path.join(projectRoot, "dist", file);
       await mkdir(path.dirname(target), { recursive: true });

@@ -13,7 +13,44 @@ export const translations = {
     "hero.line2": "More cooking.",
     "hero.description": "A different approach to deciding what to cook.",
     "teaser.soon": "Coming soon",
-    "about.eyebrow": "About ASTechno",
+    "nav.register": "Pre-register",
+    "play.label": "Move the bar from wondering to cooking",
+    "play.hint": "Drag the bar",
+    "play.start": "Still wondering",
+    "play.end": "Ready to cook",
+    "play.gift1": "There’s a gift",
+    "play.gift2": "in it for you.",
+    "register.title": "Be there when it launches.",
+    "register.body":
+      "Decisphere is our first app. Pre-register and we’ll email you the download link on launch day, along with a gift to claim. What it is stays a surprise for now.",
+    "register.label": "Email address",
+    "register.button": "Pre-register",
+    "register.sending": "Pre-registering…",
+    "register.consent":
+      "By pre-registering, you agree that we may email you about the Decisphere launch and your gift. You can change your mind at any time.",
+    "register.trap": "Leave this field empty",
+    "register.invalid":
+      "Check the email address. It should look like name@example.com.",
+    "register.unavailable":
+      "Your email wasn’t saved. Try again in a few minutes.",
+    "register.done.title": "You’re on the list.",
+    "register.done.body":
+      "We’ll email you when Decisphere launches, with your download link and how to claim your gift.",
+    "privacy.title": "How we use your email",
+    "privacy.what":
+      "AS Technology V.O.F. stores your email address, your language and the time you signed up. We use them only to email you about the Decisphere launch and your gift, based on your consent.",
+    "privacy.where":
+      "The list is stored with Cloudflare, which hosts this website. We don’t sell it or use it for anything else, and we delete it once the launch emails are sent and the gifts are claimed.",
+    "privacy.rights":
+      "To see, correct or delete your details, or to withdraw your consent, email contact@astechno.dev. You can also complain to your data protection authority. In the Netherlands, that is the Autoriteit Persoonsgegevens.",
+    "play.word1": "Pasta?",
+    "play.word2": "Soup?",
+    "play.word3": "Curry?",
+    "play.word4": "Eggs?",
+    "play.word5": "Rice?",
+    "play.word6": "Salad?",
+    "play.word7": "Pizza?",
+    "play.word8": "Tacos?",
     "about.title1": "Independent software.",
     "about.title2": "Built with purpose.",
     "about.body":
@@ -40,7 +77,44 @@ export const translations = {
     "hero.line2": "Meer koken.",
     "hero.description": "Een andere manier om te kiezen wat je gaat koken.",
     "teaser.soon": "Binnenkort",
-    "about.eyebrow": "Over ASTechno",
+    "nav.register": "Meld je aan",
+    "play.label": "Schuif de balk van twijfelen naar koken",
+    "play.hint": "Versleep de balk",
+    "play.start": "Nog aan het twijfelen",
+    "play.end": "Klaar om te koken",
+    "play.gift1": "Er ligt een",
+    "play.gift2": "cadeau klaar.",
+    "register.title": "Wees erbij vanaf dag één.",
+    "register.body":
+      "Decisphere is onze eerste app. Meld je nu aan, dan mailen we je op de dag van de lancering de downloadlink en een cadeau om te claimen. Wat het is, blijft nog even een verrassing.",
+    "register.label": "E-mailadres",
+    "register.button": "Meld je aan",
+    "register.sending": "Bezig met aanmelden…",
+    "register.consent":
+      "Door je aan te melden, ga je ermee akkoord dat we je mailen over de lancering van Decisphere en je cadeau. Je kunt je altijd bedenken.",
+    "register.trap": "Laat dit veld leeg",
+    "register.invalid":
+      "Controleer het e-mailadres. Het moet lijken op naam@voorbeeld.nl.",
+    "register.unavailable":
+      "Je e-mailadres is niet opgeslagen. Probeer het over een paar minuten opnieuw.",
+    "register.done.title": "Je staat op de lijst.",
+    "register.done.body":
+      "We mailen je zodra Decisphere er is, met je downloadlink en uitleg over hoe je je cadeau claimt.",
+    "privacy.title": "Zo gebruiken we je e-mailadres",
+    "privacy.what":
+      "AS Technology V.O.F. bewaart je e-mailadres, je taal en het moment waarop je je aanmeldde. We gebruiken die gegevens alleen om je te mailen over de lancering van Decisphere en je cadeau, op basis van je toestemming.",
+    "privacy.where":
+      "De lijst staat bij Cloudflare, dat deze website host. We verkopen de lijst niet, gebruiken hem nergens anders voor en verwijderen hem zodra de lanceringsmails zijn verstuurd en de cadeaus zijn geclaimd.",
+    "privacy.rights":
+      "Wil je je gegevens inzien, aanpassen of laten verwijderen, of je toestemming intrekken? Mail dan naar contact@astechno.dev. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens.",
+    "play.word1": "Pasta?",
+    "play.word2": "Soep?",
+    "play.word3": "Curry?",
+    "play.word4": "Eieren?",
+    "play.word5": "Rijst?",
+    "play.word6": "Salade?",
+    "play.word7": "Pizza?",
+    "play.word8": "Tacos?",
     "about.title1": "Onafhankelijke software.",
     "about.title2": "Gebouwd met een doel.",
     "about.body":
@@ -67,7 +141,44 @@ export const translations = {
     "hero.line2": "متعة أكثر في الطبخ.",
     "hero.description": "طريقة مختلفة لاختيار ما ستطبخه.",
     "teaser.soon": "قريبًا",
-    "about.eyebrow": "عن ASTechno",
+    "nav.register": "سجّل مسبقًا",
+    "play.label": "حرّك الشريط من الحيرة إلى الطبخ",
+    "play.hint": "اسحب الشريط",
+    "play.start": "ما زلت محتارًا",
+    "play.end": "جاهز للطبخ",
+    "play.gift1": "هناك هدية",
+    "play.gift2": "في انتظارك.",
+    "register.title": "كن معنا يوم الإطلاق.",
+    "register.body":
+      "Decisphere هو تطبيقنا الأول. سجّل مسبقًا وسنرسل إليك يوم الإطلاق رابط التنزيل مع هدية يمكنك استلامها. أما ما هي الهدية، فستبقى مفاجأة الآن.",
+    "register.label": "البريد الإلكتروني",
+    "register.button": "سجّل مسبقًا",
+    "register.sending": "جارٍ التسجيل…",
+    "register.consent":
+      "بالتسجيل المسبق، توافق على أن نراسلك بشأن إطلاق Decisphere وهديتك. يمكنك تغيير رأيك في أي وقت.",
+    "register.trap": "اترك هذا الحقل فارغًا",
+    "register.invalid":
+      "تحقّق من البريد الإلكتروني. يجب أن يكون بهذا الشكل: name@example.com.",
+    "register.unavailable":
+      "لم يُحفظ بريدك الإلكتروني. حاول مجددًا بعد بضع دقائق.",
+    "register.done.title": "أنت الآن على القائمة.",
+    "register.done.body":
+      "سنراسلك عند إطلاق Decisphere، ومع الرسالة رابط التنزيل وطريقة استلام هديتك.",
+    "privacy.title": "كيف نستخدم بريدك الإلكتروني",
+    "privacy.what":
+      "تحتفظ AS Technology V.O.F. ببريدك الإلكتروني ولغتك ووقت تسجيلك. نستخدم هذه البيانات فقط لمراسلتك بشأن إطلاق Decisphere وهديتك، بناءً على موافقتك.",
+    "privacy.where":
+      "تُحفظ القائمة لدى Cloudflare التي تستضيف هذا الموقع. لا نبيعها ولا نستخدمها لأي غرض آخر، ونحذفها بعد إرسال رسائل الإطلاق واستلام الهدايا.",
+    "privacy.rights":
+      "للاطلاع على بياناتك أو تصحيحها أو حذفها أو لسحب موافقتك، راسلنا على contact@astechno.dev. ويمكنك أيضًا تقديم شكوى إلى هيئة حماية البيانات، وهي في هولندا Autoriteit Persoonsgegevens.",
+    "play.word1": "باستا؟",
+    "play.word2": "شوربة؟",
+    "play.word3": "كبسة؟",
+    "play.word4": "ملوخية؟",
+    "play.word5": "أرز؟",
+    "play.word6": "سلطة؟",
+    "play.word7": "بيتزا؟",
+    "play.word8": "مقلوبة؟",
     "about.title1": "برمجيات مستقلة.",
     "about.title2": "نطوّرها لهدف واضح.",
     "about.body":
@@ -94,7 +205,44 @@ export const translations = {
     "hero.line2": "Mehr kochen.",
     "hero.description": "Ein anderer Ansatz für die Frage: Was koche ich?",
     "teaser.soon": "Demnächst",
-    "about.eyebrow": "Über ASTechno",
+    "nav.register": "Vorab anmelden",
+    "play.label": "Schieb den Balken vom Grübeln zum Kochen",
+    "play.hint": "Zieh den Balken",
+    "play.start": "Noch am Grübeln",
+    "play.end": "Bereit zum Kochen",
+    "play.gift1": "Ein Geschenk",
+    "play.gift2": "wartet auf dich.",
+    "register.title": "Sei beim Start dabei.",
+    "register.body":
+      "Decisphere ist unsere erste App. Melde dich vorab an, dann schicken wir dir am Starttag den Downloadlink und ein Geschenk zum Einlösen. Was es ist, bleibt vorerst eine Überraschung.",
+    "register.label": "E-Mail-Adresse",
+    "register.button": "Vorab anmelden",
+    "register.sending": "Wird angemeldet…",
+    "register.consent":
+      "Mit der Anmeldung stimmst du zu, dass wir dir E-Mails zum Start von Decisphere und zu deinem Geschenk schicken. Du kannst es dir jederzeit anders überlegen.",
+    "register.trap": "Dieses Feld leer lassen",
+    "register.invalid":
+      "Prüfe die E-Mail-Adresse. Sie sollte so aussehen: name@beispiel.de.",
+    "register.unavailable":
+      "Deine E-Mail-Adresse wurde nicht gespeichert. Versuche es in ein paar Minuten noch einmal.",
+    "register.done.title": "Du stehst auf der Liste.",
+    "register.done.body":
+      "Wir schreiben dir, sobald Decisphere startet, mit deinem Downloadlink und wie du dein Geschenk einlöst.",
+    "privacy.title": "So verwenden wir deine E-Mail-Adresse",
+    "privacy.what":
+      "AS Technology V.O.F. speichert deine E-Mail-Adresse, deine Sprache und den Zeitpunkt deiner Anmeldung. Wir verwenden diese Daten nur, um dir zum Start von Decisphere und zu deinem Geschenk zu schreiben. Grundlage ist deine Einwilligung.",
+    "privacy.where":
+      "Die Liste liegt bei Cloudflare, dem Hoster dieser Website. Wir verkaufen sie nicht, nutzen sie für nichts anderes und löschen sie, sobald die E-Mails zum Start verschickt und die Geschenke eingelöst sind.",
+    "privacy.rights":
+      "Wenn du deine Daten einsehen, berichtigen oder löschen lassen oder deine Einwilligung widerrufen möchtest, schreib an contact@astechno.dev. Du kannst dich auch bei deiner Datenschutzbehörde beschweren. In den Niederlanden ist das die Autoriteit Persoonsgegevens.",
+    "play.word1": "Pasta?",
+    "play.word2": "Suppe?",
+    "play.word3": "Curry?",
+    "play.word4": "Eier?",
+    "play.word5": "Reis?",
+    "play.word6": "Salat?",
+    "play.word7": "Pizza?",
+    "play.word8": "Tacos?",
     "about.title1": "Unabhängige Software.",
     "about.title2": "Mit Sinn entwickelt.",
     "about.body":
