@@ -70,39 +70,31 @@ for (const lang of languages) {
     );
     const status = [
       ...html.matchAll(
-        /<p class="teaser-status" id="teaser-status">([\s\S]*?)<\/p>/g,
+        /<span class="teaser-status" id="teaser-status"\s*>([\s\S]*?)<\/span\s*>/g,
       ),
     ];
     assert.equal(status.length, 1, "one launch hint per locale");
     assert.equal(status[0][1].trim(), translations[lang]["teaser.soon"]);
-    assert.doesNotMatch(
-      html,
-      /class="(?:orbit|teaser-top|teaser-bottom|logo-glow|ribbon|hero-actions|button|principle-number|section-index)/,
-    );
     assert.match(html, /<figure\s+class="teaser"\s+id="decisphere"/);
-    assert.match(
-      html,
-      /<figcaption class="teaser-name" id="teaser-name">[\s\S]*?<bdi>Decisphere<\/bdi>[\s\S]*?<\/figcaption>/,
-    );
-    assert.doesNotMatch(
-      html,
-      /product-section|product-intro|product-copy|class="principles"|<h3\b/,
-    );
+    assert.match(html, /id="teaser-name">[\s\S]*?alt="Decisphere"/);
     assert.doesNotMatch(
       html,
       /\bbudget\b|cooking time|recommendations?|receptaanbevelingen|rezeptempfehlungen|zubereitungszeit|ميزانيتك|الميزانية|اقتراحات للوصفات/i,
     );
     assert.ok(html.includes(translations[lang]["hero.description"]));
     assert.ok(html.includes(translations[lang]["footer.contact"]));
-    const main = html.match(/<main\b[\s\S]*?<\/main>/)[0];
-    assert.doesNotMatch(main, /<(?:a|button)\b/, "no body calls to action");
-    const visibleText = html
-      .match(/<body\b[\s\S]*?<\/body>/)[0]
-      .replace(/<[^>]+>/g, " ");
-    assert.equal(
-      [...visibleText.matchAll(/\bDecisphere\b/g)].length,
-      2,
-      "product named intentionally in navigation and teaser caption",
+    const form = html.match(/<form\b[\s\S]*?<\/form>/)[0];
+    assert.match(form, /action="\/api\/register"\s+method="post"/);
+    assert.match(form, /name="email"\s+type="email"/);
+    assert.ok(form.includes(`name="lang" value="${lang}"`));
+    assert.ok(
+      form.includes(translations[lang]["register.consent"]),
+      "consent wording sits with the button",
+    );
+    for (const key of ["what", "where", "rights"])
+      assert.ok(html.includes(translations[lang][`privacy.${key}`]));
+    assert.ok(
+      translations[lang]["privacy.rights"].includes("contact@astechno.dev"),
     );
     const year = new Intl.DateTimeFormat("en", {
       year: "numeric",
@@ -181,13 +173,12 @@ test("accessible text palette meets WCAG AA contrast", () => {
     return rgb[0] * 0.2126 + rgb[1] * 0.7152 + rgb[2] * 0.0722;
   };
   for (const [foreground, background] of [
-    ["23201e", "f6f2eb"],
-    ["625a54", "f6f2eb"],
-    ["625a54", "ede6dc"],
-    ["a6401b", "f6f2eb"],
-    ["a6401b", "ede6dc"],
-    ["23201e", "f27035"],
-    ["ffffff", "23201e"],
+    ["161616", "ffffff"],
+    ["161616", "fe7418"],
+    ["5c5c5c", "ffffff"],
+    ["ffffff", "161616"],
+    ["d0d0d0", "161616"],
+    ["ffffff", "3a3a3a"],
   ]) {
     const pair = [luminance(foreground), luminance(background)].sort(
       (a, b) => b - a,

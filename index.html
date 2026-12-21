@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#F6F2EB" />
+    <meta name="theme-color" content="#FFFFFF" />
     <title>Decisphere is coming | ASTechno</title>
     <meta name="description" content="ASTechno, independent software from the Netherlands. Decisphere is coming. A different approach to deciding what to cook." />
     <link rel="canonical" href="https://www.astechno.dev/" />
@@ -37,6 +37,14 @@
       content="https://www.astechno.dev/logo-nav.png"
     />
     <meta name="twitter:image:alt" content="ASTechno logo" />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link
+      rel="preload"
+      href="./assets/fonts/readex-pro-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
     <link rel="stylesheet" href="./styles.css" />
     <script src="./script.js" defer></script>
     <script type="application/ld+json">
@@ -45,6 +53,7 @@
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
+    <div class="flood" id="flood" aria-hidden="true"></div>
     <header class="site-header wrap" id="top" tabindex="-1">
       <a class="brand" href="./" aria-label="ASTechno home">
         <span class="brand-mark" aria-hidden="true">
@@ -56,6 +65,7 @@
         <nav class="main-nav" aria-label="Main navigation">
           <a href="#decisphere">Decisphere</a>
           <a href="#about">About us</a>
+          <a href="#register">Pre-register</a>
         </nav>
         <nav class="languages" aria-label="Choose language">
           <a
@@ -100,8 +110,12 @@
     <main id="main" tabindex="-1">
       <section class="hero wrap" aria-labelledby="hero-title">
         <div class="hero-copy" id="building">
-          <h1 id="hero-title">Less wondering.<br /><em>More cooking.</em></h1>
+          <h1 id="hero-title">
+            <span class="line line-wondering">Less wondering.</span>
+            <span class="line line-cooking">More cooking.</span>
+          </h1>
           <p class="hero-description">A different approach to deciding what to cook.</p>
+          <a class="button" href="#register">Pre-register</a>
         </div>
         <figure
           class="teaser"
@@ -109,21 +123,173 @@
           tabindex="-1"
           aria-labelledby="teaser-name teaser-status"
         >
-          <p class="teaser-status" id="teaser-status">Coming soon</p>
-          <div class="product-symbol" aria-hidden="true">
-            <img
-              class="product-logo"
-              src="./assets/decisphere-logo.png"
-              width="513"
-              height="580"
-              alt=""
-              fetchpriority="high"
+          <div class="play" id="play" dir="ltr">
+            <svg
+              class="play-symbol"
+              viewBox="-6 6 547 447"
+              aria-hidden="true"
+              focusable="false"
+            >
+              <defs>
+                <clipPath id="decided">
+                  <rect
+                    id="decided-area"
+                    x="-6"
+                    y="0"
+                    width="241"
+                    height="460"
+                  />
+                </clipPath>
+                <clipPath id="undecided">
+                  <rect
+                    id="undecided-area"
+                    x="297"
+                    y="0"
+                    width="600"
+                    height="460"
+                  />
+                </clipPath>
+              </defs>
+              <g clip-path="url(#undecided)">
+                <ellipse
+                  class="ring"
+                  cx="267.5"
+                  cy="229.5"
+                  rx="216.5"
+                  ry="207"
+                />
+                <g class="words" direction="ltr">
+                  <text x="372" y="112">Pasta?</text>
+                  <text x="392" y="190">Soup?</text>
+                  <text x="378" y="270">Curry?</text>
+                  <text x="362" y="350">Eggs?</text>
+                  <text x="172" y="104">Rice?</text>
+                  <text x="138" y="184">Salad?</text>
+                  <text x="150" y="272">Pizza?</text>
+                  <text x="178" y="354">Again?</text>
+                </g>
+              </g>
+              <ellipse
+                class="disc"
+                cx="267.5"
+                cy="229.5"
+                rx="226.5"
+                ry="217"
+                clip-path="url(#decided)"
+              />
+              <g class="gift" direction="ltr">
+                <text x="267.5" y="222">There’s a gift</text>
+                <text x="267.5" y="272">in it for you.</text>
+              </g>
+              <rect
+                class="bar"
+                id="bar"
+                x="252"
+                y="13"
+                width="28"
+                height="434"
+              />
+            </svg>
+            <input
+              class="play-input"
+              id="play-input"
+              type="range"
+              min="0"
+              max="100"
+              value="50"
+              aria-label="Move the bar from wondering to cooking"
+              data-start="Still wondering"
+              data-end="Ready to cook"
+              hidden
             />
           </div>
-          <figcaption class="teaser-name" id="teaser-name">
-            <bdi>Decisphere</bdi>
+          <p class="play-hint" id="play-hint" aria-hidden="true" hidden>
+            Drag the bar
+          </p>
+          <figcaption class="teaser-caption">
+            <span class="wordmark" id="teaser-name">
+              <img
+                src="./assets/decisphere-logo.png"
+                width="513"
+                height="580"
+                alt="Decisphere"
+              />
+            </span>
+            <span class="teaser-status" id="teaser-status"
+              >Coming soon</span
+            >
           </figcaption>
         </figure>
+      </section>
+      <section
+        class="register-section"
+        id="register"
+        aria-labelledby="register-title"
+        tabindex="-1"
+      >
+        <div class="wrap register-grid">
+          <div class="register-copy">
+            <h2 id="register-title">Be there when it launches.</h2>
+            <p>Decisphere is our first app. Pre-register and we’ll email you the download link on launch day, along with a gift to claim. What it is stays a surprise for now.</p>
+          </div>
+          <div class="register-action">
+            <div class="registered" id="registered" tabindex="-1">
+              <h3>You’re on the list.</h3>
+              <p>We’ll email you when Decisphere launches, with your download link and how to claim your gift.</p>
+            </div>
+            <p class="form-error form-error-static" id="error-invalid">
+              Check the email address. It should look like name@example.com.
+            </p>
+            <p class="form-error form-error-static" id="error-unavailable">
+              Your email wasn’t saved. Try again in a few minutes.
+            </p>
+            <form
+              class="register-form"
+              id="register-form"
+              action="/api/register"
+              method="post"
+              data-invalid="Check the email address. It should look like name@example.com."
+              data-unavailable="Your email wasn’t saved. Try again in a few minutes."
+              data-sending="Pre-registering…"
+            >
+              <input type="hidden" name="lang" value="en" />
+              <div class="trap" aria-hidden="true">
+                <label for="website">Leave this field empty</label>
+                <input
+                  id="website"
+                  name="website"
+                  type="text"
+                  tabindex="-1"
+                  autocomplete="off"
+                />
+              </div>
+              <label for="email">Email address</label>
+              <div class="field">
+                <input
+                  id="email"
+                  name="email"
+                  type="email"
+                  dir="ltr"
+                  autocomplete="email"
+                  maxlength="254"
+                  required
+                  aria-describedby="email-error consent"
+                />
+                <button class="button" type="submit">
+                  Pre-register
+                </button>
+              </div>
+              <p class="form-error" id="email-error" role="alert"></p>
+              <p class="consent" id="consent">By pre-registering, you agree that we may email you about the Decisphere launch and your gift. You can change your mind at any time.</p>
+            </form>
+            <details class="privacy">
+              <summary>How we use your email</summary>
+              <p>AS Technology V.O.F. stores your email address, your language and the time you signed up. We use them only to email you about the Decisphere launch and your gift, based on your consent.</p>
+              <p>The list is stored with Cloudflare, which hosts this website. We don’t sell it or use it for anything else, and we delete it once the launch emails are sent and the gifts are claimed.</p>
+              <p>To see, correct or delete your details, or to withdraw your consent, email contact@astechno.dev. You can also complain to your data protection authority. In the Netherlands, that is the Autoriteit Persoonsgegevens.</p>
+            </details>
+          </div>
+        </div>
       </section>
       <section
         class="about-section"
@@ -132,15 +298,8 @@
         tabindex="-1"
       >
         <div class="wrap about-grid">
-          <div>
-            <p class="eyebrow">About ASTechno</p>
-            <h2 id="about-title">
-              Independent software.<br /><em>Built with purpose.</em>
-            </h2>
-          </div>
-          <div class="about-copy">
-            <p>ASTechno is an independent software company based in the Netherlands. We develop thoughtful products for everyday life.</p>
-          </div>
+          <h2 id="about-title">Independent software.<br />Built with purpose.</h2>
+          <p>ASTechno is an independent software company based in the Netherlands. We develop thoughtful products for everyday life.</p>
         </div>
       </section>
     </main>
@@ -149,11 +308,11 @@
         <div class="footer-top">
           <div>
             <a class="footer-brand" href="./" aria-label="ASTechno home"
-              >ASTechno<span class="brand-period">.</span></a
+              >ASTechno</a
             >
           </div>
           <div class="footer-contact">
-            <span class="eyebrow">Say hello</span
+            <span>Say hello</span
             ><a href="mailto:contact@astechno.dev" dir="ltr"
               >contact@astechno.dev</a
             >
@@ -187,7 +346,7 @@
               <time data-copyright-year datetime="2026">2026</time> AS
               Technology V.O.F.</bdi
             ></small
-          ><a href="#top">Back to top<span aria-hidden="true"> ↑</span></a>
+          ><a href="#top">Back to top</a>
         </div>
       </div>
     </footer>

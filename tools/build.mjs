@@ -31,6 +31,7 @@ export async function renderPage(lang) {
     dir: lang === "ar" ? "rtl" : "ltr",
     root: lang === "en" ? "./" : "../",
     home: "./",
+    fontSubset: lang === "ar" ? "arabic" : "latin",
     canonical: pageUrl(lang),
     locale: localeCodes[lang],
     year: new Intl.DateTimeFormat("en", {
@@ -133,7 +134,11 @@ async function build() {
       "styles.css",
       "script.js",
       "logo-nav.png",
+      "favicon.svg",
       "assets/decisphere-logo.png",
+      "assets/fonts/readex-pro-latin.woff2",
+      "assets/fonts/readex-pro-arabic.woff2",
+      "assets/fonts/OFL.txt",
     ]) {
       const target = path.join(projectRoot, "dist", file);
       await mkdir(path.dirname(target), { recursive: true });
