@@ -227,16 +227,38 @@
         aria-labelledby="register-title"
         tabindex="-1"
       >
+        <div class="wrap registered" id="registered" tabindex="-1">
+          <svg
+            class="registered-check"
+            viewBox="0 0 100 100"
+            aria-hidden="true"
+            focusable="false"
+          >
+            <circle cx="50" cy="50" r="50" />
+            <path d="M28 52l15 15 29-33" pathLength="1" />
+          </svg>
+          <div>
+            <h2>Du bist angemeldet!</h2>
+            <p class="registered-email">
+              <bdi id="registered-email"></bdi>
+            </p>
+            <p>Wir schreiben dir, sobald Decisphere startet, mit deinem Downloadlink und wie du dein Geschenk einlöst.</p>
+            <button
+              class="text-button"
+              id="register-again"
+              type="button"
+              hidden
+            >
+              Weitere E-Mail-Adresse anmelden
+            </button>
+          </div>
+        </div>
         <div class="wrap register-grid">
           <div class="register-copy">
             <h2 id="register-title">Sei beim Start dabei.</h2>
             <p>Decisphere ist unsere erste App. Melde dich vorab an, dann schicken wir dir am Starttag den Downloadlink und ein Geschenk zum Einlösen. Was es ist, bleibt vorerst eine Überraschung.</p>
           </div>
           <div class="register-action">
-            <div class="registered" id="registered" tabindex="-1">
-              <h3>Du stehst auf der Liste.</h3>
-              <p>Wir schreiben dir, sobald Decisphere startet, mit deinem Downloadlink und wie du dein Geschenk einlöst.</p>
-            </div>
             <p class="form-error form-error-static" id="error-invalid">
               Prüfe die E-Mail-Adresse. Sie sollte so aussehen: name@beispiel.de.
             </p>
