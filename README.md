@@ -52,7 +52,7 @@ Use the second statement when someone asks to be removed. The address must be in
 
 - Addresses are not confirmed by email, so the list can contain typos or addresses entered by someone else.
 - Every launch email needs a way to opt out.
-- The page promises a gift to everyone who pre-registers, which they can claim for 90 days after the launch email. Repeat that deadline in the email, and delete the list when it passes, as the privacy notice promises.
+- The page promises everyone who pre-registers a gift of extra in-app perks for early users, which they can claim for 90 days after the launch email. Repeat that deadline in the email, and delete the list when it passes, as the privacy notice promises.
 - When the consent or privacy wording changes, change `CONSENT_VERSION` in the function too.
 
 ## Design
