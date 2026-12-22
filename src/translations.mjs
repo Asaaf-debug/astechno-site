@@ -35,13 +35,13 @@ export const translations = {
       "Your email wasn’t saved. Try again in a few minutes.",
     "register.done.title": "You’re pre-registered!",
     "register.done.body":
-      "We’ll email you when Decisphere launches, with your download link and how to claim your gift.",
+      "We’ll email you when Decisphere launches, with your download link and how to claim your gift. You’ll have 90 days to claim it.",
     "register.done.again": "Register another email address",
     "privacy.title": "How we use your email",
     "privacy.what":
       "AS Technology V.O.F. stores your email address, your language and the time you signed up. We use them only to email you about the Decisphere launch and your gift, based on your consent.",
     "privacy.where":
-      "The list is stored with Cloudflare, which hosts this website. We don’t sell it or use it for anything else, and we delete it once the launch emails are sent and the gifts are claimed.",
+      "The list is stored with Cloudflare, which hosts this website. We don’t sell it or use it for anything else, and we delete it 90 days after the launch email is sent, whether or not you have claimed your gift.",
     "privacy.rights":
       "To see, correct or delete your details, or to withdraw your consent, email contact@astechno.dev. You can also complain to your data protection authority. In the Netherlands, that is the Autoriteit Persoonsgegevens.",
     "play.word1": "Pasta?",
@@ -100,13 +100,13 @@ export const translations = {
       "Je e-mailadres is niet opgeslagen. Probeer het over een paar minuten opnieuw.",
     "register.done.title": "Je bent aangemeld!",
     "register.done.body":
-      "We mailen je zodra Decisphere er is, met je downloadlink en uitleg over hoe je je cadeau claimt.",
+      "We mailen je zodra Decisphere er is, met je downloadlink en uitleg over hoe je je cadeau claimt. Daar heb je 90 dagen de tijd voor.",
     "register.done.again": "Nog een e-mailadres aanmelden",
     "privacy.title": "Zo gebruiken we je e-mailadres",
     "privacy.what":
       "AS Technology V.O.F. bewaart je e-mailadres, je taal en het moment waarop je je aanmeldde. We gebruiken die gegevens alleen om je te mailen over de lancering van Decisphere en je cadeau, op basis van je toestemming.",
     "privacy.where":
-      "De lijst staat bij Cloudflare, dat deze website host. We verkopen de lijst niet, gebruiken hem nergens anders voor en verwijderen hem zodra de lanceringsmails zijn verstuurd en de cadeaus zijn geclaimd.",
+      "De lijst staat bij Cloudflare, dat deze website host. We verkopen de lijst niet, gebruiken hem nergens anders voor en verwijderen hem 90 dagen na het versturen van de lanceringsmail, ook als je je cadeau niet hebt geclaimd.",
     "privacy.rights":
       "Wil je je gegevens inzien, aanpassen of laten verwijderen, of je toestemming intrekken? Mail dan naar contact@astechno.dev. Je kunt ook een klacht indienen bij de Autoriteit Persoonsgegevens.",
     "play.word1": "Pasta?",
@@ -165,13 +165,13 @@ export const translations = {
       "لم يُحفظ بريدك الإلكتروني. حاول مجددًا بعد بضع دقائق.",
     "register.done.title": "تم تسجيلك بنجاح!",
     "register.done.body":
-      "سنراسلك عند إطلاق Decisphere، ومع الرسالة رابط التنزيل وطريقة استلام هديتك.",
+      "سنراسلك عند إطلاق Decisphere، ومع الرسالة رابط التنزيل وطريقة استلام هديتك. سيكون لديك 90 يومًا لاستلامها.",
     "register.done.again": "سجّل بريدًا إلكترونيًا آخر",
     "privacy.title": "كيف نستخدم بريدك الإلكتروني",
     "privacy.what":
       "تحتفظ AS Technology V.O.F. ببريدك الإلكتروني ولغتك ووقت تسجيلك. نستخدم هذه البيانات فقط لمراسلتك بشأن إطلاق Decisphere وهديتك، بناءً على موافقتك.",
     "privacy.where":
-      "تُحفظ القائمة لدى Cloudflare التي تستضيف هذا الموقع. لا نبيعها ولا نستخدمها لأي غرض آخر، ونحذفها بعد إرسال رسائل الإطلاق واستلام الهدايا.",
+      "تُحفظ القائمة لدى Cloudflare التي تستضيف هذا الموقع. لا نبيعها ولا نستخدمها لأي غرض آخر، ونحذفها بعد 90 يومًا من إرسال رسالة الإطلاق، سواء استلمت هديتك أم لا.",
     "privacy.rights":
       "للاطلاع على بياناتك أو تصحيحها أو حذفها أو لسحب موافقتك، راسلنا على contact@astechno.dev. ويمكنك أيضًا تقديم شكوى إلى هيئة حماية البيانات، وهي في هولندا Autoriteit Persoonsgegevens.",
     "play.word1": "باستا؟",
@@ -230,13 +230,13 @@ export const translations = {
       "Deine E-Mail-Adresse wurde nicht gespeichert. Versuche es in ein paar Minuten noch einmal.",
     "register.done.title": "Du bist angemeldet!",
     "register.done.body":
-      "Wir schreiben dir, sobald Decisphere startet, mit deinem Downloadlink und wie du dein Geschenk einlöst.",
+      "Wir schreiben dir, sobald Decisphere startet, mit deinem Downloadlink und wie du dein Geschenk einlöst. Dafür hast du 90 Tage Zeit.",
     "register.done.again": "Weitere E-Mail-Adresse anmelden",
     "privacy.title": "So verwenden wir deine E-Mail-Adresse",
     "privacy.what":
       "AS Technology V.O.F. speichert deine E-Mail-Adresse, deine Sprache und den Zeitpunkt deiner Anmeldung. Wir verwenden diese Daten nur, um dir zum Start von Decisphere und zu deinem Geschenk zu schreiben. Grundlage ist deine Einwilligung.",
     "privacy.where":
-      "Die Liste liegt bei Cloudflare, dem Hoster dieser Website. Wir verkaufen sie nicht, nutzen sie für nichts anderes und löschen sie, sobald die E-Mails zum Start verschickt und die Geschenke eingelöst sind.",
+      "Die Liste liegt bei Cloudflare, dem Hoster dieser Website. Wir verkaufen sie nicht, nutzen sie für nichts anderes und löschen sie 90 Tage nach dem Versand der E-Mail zum Start, auch wenn du dein Geschenk nicht eingelöst hast.",
     "privacy.rights":
       "Wenn du deine Daten einsehen, berichtigen oder löschen lassen oder deine Einwilligung widerrufen möchtest, schreib an contact@astechno.dev. Du kannst dich auch bei deiner Datenschutzbehörde beschweren. In den Niederlanden ist das die Autoriteit Persoonsgegevens.",
     "play.word1": "Pasta?",
@@ -295,13 +295,13 @@ export const translations = {
       "E-postadressen din ble ikke lagret. Prøv igjen om noen minutter.",
     "register.done.title": "Du er påmeldt!",
     "register.done.body":
-      "Vi sender deg en e-post når Decisphere lanseres, med nedlastingslenken og hvordan du henter gaven din.",
+      "Vi sender deg en e-post når Decisphere lanseres, med nedlastingslenken og hvordan du henter gaven din. Du har 90 dager på deg.",
     "register.done.again": "Meld på en annen e-postadresse",
     "privacy.title": "Slik bruker vi e-postadressen din",
     "privacy.what":
       "AS Technology V.O.F. lagrer e-postadressen din, språket ditt og tidspunktet du meldte deg på. Vi bruker opplysningene bare til å sende deg e-post om lanseringen av Decisphere og gaven din, basert på samtykket ditt.",
     "privacy.where":
-      "Listen lagres hos Cloudflare, som drifter dette nettstedet. Vi selger den ikke og bruker den ikke til noe annet, og vi sletter den når e-postene om lanseringen er sendt og gavene er hentet.",
+      "Listen lagres hos Cloudflare, som drifter dette nettstedet. Vi selger den ikke og bruker den ikke til noe annet, og vi sletter den 90 dager etter at e-posten om lanseringen er sendt, uansett om du har hentet gaven din.",
     "privacy.rights":
       "Vil du se, rette eller slette opplysningene dine, eller trekke tilbake samtykket? Send en e-post til contact@astechno.dev. Du kan også klage til datatilsynsmyndigheten der du bor. I Norge er det Datatilsynet, og i Nederland er det Autoriteit Persoonsgegevens.",
     "play.word1": "Pasta?",
