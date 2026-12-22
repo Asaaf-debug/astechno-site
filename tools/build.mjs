@@ -78,6 +78,13 @@ export async function renderPage(lang) {
           logo: "https://www.astechno.dev/logo-nav.png",
           email: "contact@astechno.dev",
           vatID: "NL869102801B01",
+          address: {
+            "@type": "PostalAddress",
+            streetAddress: "Deenebstraat 9",
+            postalCode: "7521 ZH",
+            addressLocality: "Enschede",
+            addressCountry: "NL",
+          },
           identifier: {
             "@type": "PropertyValue",
             propertyID: "KvK",

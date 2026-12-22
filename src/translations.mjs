@@ -63,6 +63,7 @@ export const translations = {
     "legal.trade": "Trading name",
     "legal.kvk": "Chamber of Commerce (KvK)",
     "legal.vat": "VAT identification number",
+    "legal.address": "Business address",
   },
   nl: {
     "meta.title": "Decisphere komt eraan | ASTechno",
@@ -128,6 +129,7 @@ export const translations = {
     "legal.trade": "Handelsnaam",
     "legal.kvk": "KvK-nummer",
     "legal.vat": "Btw-identificatienummer",
+    "legal.address": "Vestigingsadres",
   },
   ar: {
     "meta.title": "Decisphere قريبًا | ASTechno",
@@ -193,6 +195,7 @@ export const translations = {
     "legal.trade": "الاسم التجاري",
     "legal.kvk": "رقم السجل التجاري (KvK)",
     "legal.vat": "رقم تعريف ضريبة القيمة المضافة",
+    "legal.address": "عنوان الشركة",
   },
   de: {
     "meta.title": "Decisphere kommt bald | ASTechno",
@@ -258,6 +261,7 @@ export const translations = {
     "legal.trade": "Handelsname",
     "legal.kvk": "Handelsregisternummer (KvK)",
     "legal.vat": "Umsatzsteuer-Identifikationsnummer",
+    "legal.address": "Geschäftsanschrift",
   },
   no: {
     "meta.title": "Decisphere kommer snart | ASTechno",
@@ -323,6 +327,7 @@ export const translations = {
     "legal.trade": "Handelsnavn",
     "legal.kvk": "Nederlandsk foretaksregister (KvK)",
     "legal.vat": "MVA-nummer",
+    "legal.address": "Forretningsadresse",
   },
 };
 

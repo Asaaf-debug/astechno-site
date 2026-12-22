@@ -674,7 +674,7 @@ h2 {
 }
 .legal-details {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 1.25rem 2rem;
   margin: 1rem 0 0;
   font-size: 0.875rem;
