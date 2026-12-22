@@ -57,7 +57,7 @@ Use the second statement when someone asks to be removed. The address must be in
 
 ## Design
 
-White, orange and black come from the Decisphere logo. The opening symbol is an SVG drawn to the logo's own measurements. Dragging its bar covers the "wondering" half, shifts the weight of the headline from the first line to the second, and at the end fills the opening screen with orange and shows the gift message. A range input gives the same control to keyboards and screen readers. Reduced-motion preferences turn off the opening nudge and all transitions.
+White, orange and black come from the Decisphere logo. The opening symbol is an SVG drawn to the logo's own measurements. Dragging its bar covers the "wondering" half, shifts the weight of the headline from the first line to the second, and at the end fills the opening screen with orange and tosses out ingredients around the gift message. A range input gives the same control to keyboards and screen readers. Reduced-motion preferences turn off the opening nudge and all transitions.
 
 Readex Pro (SIL Open Font License, `assets/fonts/OFL.txt`) is self-hosted. It covers Latin and Arabic and has a variable weight.
 
