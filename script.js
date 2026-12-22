@@ -64,7 +64,6 @@ function setPosition(value) {
   const root = document.documentElement;
   root.style.setProperty("--wondering", Math.round(700 - 460 * share));
   root.style.setProperty("--cooking", Math.round(240 + 460 * share));
-  root.style.setProperty("--gift", Math.max(0, (share - 0.8) / 0.2));
 
   playInput.value = position;
   playInput.setAttribute(

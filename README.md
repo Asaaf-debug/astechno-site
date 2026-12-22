@@ -52,12 +52,12 @@ Use the second statement when someone asks to be removed. The address must be in
 
 - Addresses are not confirmed by email, so the list can contain typos or addresses entered by someone else.
 - Every launch email needs a way to opt out.
-- The page promises a gift to everyone who pre-registers, and promises to delete the list once the launch emails are sent and gifts are claimed.
+- The page promises everyone who pre-registers a gift of extra in-app perks for early users, which they can claim for 90 days after the launch email. Repeat that deadline in the email, and delete the list when it passes, as the privacy notice promises.
 - When the consent or privacy wording changes, change `CONSENT_VERSION` in the function too.
 
 ## Design
 
-White, orange and black come from the Decisphere logo. The opening symbol is an SVG drawn to the logo's own measurements. Dragging its bar covers the "wondering" half, shifts the weight of the headline from the first line to the second, and at the end fills the opening screen with orange and shows the gift message. A range input gives the same control to keyboards and screen readers. Reduced-motion preferences turn off the opening nudge and all transitions.
+White, orange and black come from the Decisphere logo. The opening symbol is an SVG drawn to the logo's own measurements. Dragging its bar covers the "wondering" half, shifts the weight of the headline from the first line to the second, and at the end fills the opening screen with orange and tosses out ingredients around the gift message. A range input gives the same control to keyboards and screen readers. Reduced-motion preferences turn off the opening nudge and all transitions.
 
 Readex Pro (SIL Open Font License, `assets/fonts/OFL.txt`) is self-hosted. It covers Latin and Arabic and has a variable weight.
 

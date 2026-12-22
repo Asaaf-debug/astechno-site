@@ -11,7 +11,7 @@ export const EMAIL_PATTERN =
 
 // Change this whenever the consent wording or privacy notice changes, so each
 // stored address can be matched to the text its owner agreed to.
-export const CONSENT_VERSION = "2026-12-21";
+export const CONSENT_VERSION = "2026-12-22";
 
 const CREATE_TABLE = `CREATE TABLE IF NOT EXISTS preregistrations (
   email TEXT PRIMARY KEY,

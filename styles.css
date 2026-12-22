@@ -26,7 +26,6 @@
   --mist: #d0d0d0;
   --wondering: 470;
   --cooking: 470;
-  --gift: 0;
 }
 
 * {
@@ -330,10 +329,92 @@ h1 {
 .words {
   font-size: 27px;
 }
+/* The payoff: ingredients are tossed out of the symbol as the bar lands. */
+.gift,
+.bit {
+  opacity: 0;
+  transform-box: fill-box;
+  transform-origin: center;
+}
 .gift {
-  font-size: 41px;
-  font-weight: 600;
-  opacity: var(--gift);
+  font-size: 53px;
+  font-weight: 700;
+}
+.is-decided :is(.gift, .bit) {
+  opacity: 1;
+}
+.is-decided .gift {
+  animation: pop 550ms 120ms cubic-bezier(0.2, 1.8, 0.4, 1) backwards;
+}
+.is-decided .gift-second {
+  animation-delay: 260ms;
+}
+.is-decided .bit {
+  animation:
+    toss 800ms calc(var(--order) * 35ms) cubic-bezier(0.2, 1.5, 0.4, 1)
+      backwards,
+    sway 1.3s calc(800ms + var(--order) * 60ms) ease-in-out 3;
+}
+.is-decided .bar {
+  transform-box: fill-box;
+  transform-origin: bottom;
+  animation: land 600ms ease-out;
+}
+@keyframes pop {
+  from {
+    opacity: 0;
+    transform: scale(0.3) rotate(-12deg);
+  }
+}
+@keyframes toss {
+  from {
+    opacity: 0;
+    transform: translate(var(--from-x), var(--from-y)) rotate(-260deg)
+      scale(0.2);
+  }
+}
+@keyframes sway {
+  50% {
+    transform: translateY(-9px) rotate(9deg);
+  }
+}
+@keyframes land {
+  25% {
+    transform: skewX(-5deg);
+  }
+  55% {
+    transform: skewX(3deg);
+  }
+  80% {
+    transform: skewX(-1deg);
+  }
+}
+.bits .white {
+  fill: var(--white);
+}
+.bits .black {
+  fill: var(--black);
+}
+.bits .yellow {
+  fill: #ffd84a;
+}
+.bits .green {
+  fill: #0d6b3c;
+}
+.bits :is(.vein, .ridge, .ring-white) {
+  fill: none;
+  stroke-width: 3;
+  stroke-linecap: round;
+}
+.bits .vein {
+  stroke: #8fd18a;
+}
+.bits .ridge {
+  stroke: #d98f00;
+}
+.bits .ring-white {
+  stroke: var(--white);
+  stroke-width: 8;
 }
 .play-input {
   position: absolute;
@@ -630,6 +711,13 @@ h2 {
 [dir="rtl"] :is(h1, h2, h3),
 [dir="rtl"] .play-symbol text {
   letter-spacing: 0;
+}
+[dir="rtl"] .gift {
+  font-size: 52px;
+  translate: 0 -16px;
+}
+[dir="rtl"] .gift-second {
+  translate: 0 14px;
 }
 [dir="rtl"] :is(h1, h2) {
   line-height: 1.4;
