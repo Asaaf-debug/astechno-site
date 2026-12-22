@@ -713,8 +713,8 @@ h2 {
   letter-spacing: 0;
 }
 [dir="rtl"] .gift {
-  font-size: 60px;
-  translate: 0 -18px;
+  font-size: 52px;
+  translate: 0 -16px;
 }
 [dir="rtl"] .gift-second {
   translate: 0 14px;
