@@ -83,7 +83,7 @@ Published in the footer of every page:
 - Trading name: ASTechno
 - KvK: 99714922
 - VAT identification number: NL869102801B01
-- Business address: Deenebstraat 9, Enschede (supplied by the owner on 22 December 2026; postcode not supplied)
+- Business address: Deenebstraat 9, 7521 ZH Enschede (supplied by the owner on 22 December 2026)
 - Email: contact@astechno.dev
 
 Founders' personal names are removed from generated public text, metadata, and structured data. No confirmed requirement to display those names was identified for this Dutch company teaser.

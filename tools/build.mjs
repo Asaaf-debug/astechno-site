@@ -81,6 +81,7 @@ export async function renderPage(lang) {
           address: {
             "@type": "PostalAddress",
             streetAddress: "Deenebstraat 9",
+            postalCode: "7521 ZH",
             addressLocality: "Enschede",
             addressCountry: "NL",
           },
