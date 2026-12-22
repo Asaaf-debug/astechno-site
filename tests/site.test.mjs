@@ -63,6 +63,7 @@ for (const lang of languages) {
     const header = html.match(/<header\b[\s\S]*?<\/header>/)[0];
     assert.ok(header.includes('class="brand-name">ASTechno</span>'));
     assert.doesNotMatch(header, /AS Technology|V\.O\.F\./);
+    assert.ok(html.includes("<bdi>Deenebstraat 9, Enschede</bdi>"));
     assert.equal(
       [...html.matchAll(/href="mailto:/g)].length,
       1,

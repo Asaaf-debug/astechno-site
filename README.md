@@ -75,21 +75,22 @@ npx eslint@10.13.0 .
 npx html-validate@11.17.0 index.html nl/index.html ar/index.html de/index.html no/index.html
 ```
 
-## Company disclosures — owner decision still outstanding
+## Company disclosures
 
-Preserved from the existing site:
+Published in the footer of every page:
 
 - Registered name: AS Technology V.O.F.
 - Trading name: ASTechno
 - KvK: 99714922
 - VAT identification number: NL869102801B01
+- Business address: Deenebstraat 9, Enschede (supplied by the owner on 22 December 2026; postcode not supplied)
 - Email: contact@astechno.dev
 
 Founders' personal names are removed from generated public text, metadata, and structured data. No confirmed requirement to display those names was identified for this Dutch company teaser.
 
-The original site supplied no business address or additional rapid-contact method. On 25 October 2026 the owner said these are not yet available and instructed that they be skipped. No address or phone number has been inferred or published. This leaves a disclosure gap to resolve before a production release is treated as legally complete.
+The owner chose on 22 December 2026 to publish the business address only. No phone number or chat option is published, so a second rapid-contact method is still open.
 
-The Netherlands Enterprise Agency's [business correspondence guidance](https://business.gov.nl/regulations/rules-business-correspondence/) calls for business identity, physical-address details (with an exception for a visiting address shielded in the Business Register), and contact details such as email plus phone or chat. No shielding status has been confirmed here. [EU e-commerce Directive Article 5](https://eur-lex.europa.eu/eli/dir/2000/31/oj) also addresses provider identity, geographic address, effective direct contact, register information and applicable VAT identification. [CJEU case C-298/07](https://eur-lex.europa.eu/legal-content/SL-EN/TXT/?from=SL&uri=CELEX%3A62007CJ0298) explains that additional rapid-contact information need not necessarily be a telephone number. These sources were reviewed on 25 October 2026; the implementation does not assert legal compliance.
+The Netherlands Enterprise Agency's [business correspondence guidance](https://business.gov.nl/regulations/rules-business-correspondence/) calls for business identity, physical-address details (with an exception for a visiting address shielded in the Business Register), and contact details such as email plus phone or chat. [EU e-commerce Directive Article 5](https://eur-lex.europa.eu/eli/dir/2000/31/oj) also addresses provider identity, geographic address, effective direct contact, register information and applicable VAT identification. [CJEU case C-298/07](https://eur-lex.europa.eu/legal-content/SL-EN/TXT/?from=SL&uri=CELEX%3A62007CJ0298) explains that additional rapid-contact information need not necessarily be a telephone number. These sources were reviewed on 25 October 2026; the implementation does not assert legal compliance.
 
 ## Hosting
 
